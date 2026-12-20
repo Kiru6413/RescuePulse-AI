@@ -21,6 +21,7 @@ class _AuthScreenState extends State<AuthScreen> {
   final _formKey = GlobalKey<FormState>();
   final _fullName = TextEditingController();
   final _phone = TextEditingController();
+
   final _email = TextEditingController();
   final _password = TextEditingController();
   final _emergencyName = TextEditingController();
